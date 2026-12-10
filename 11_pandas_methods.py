@@ -14,3 +14,4 @@ print("Count of each unique value in the series:\n", numbers.value_counts())
 print("check whether 1,2,3 are in the series or not:", numbers.isin([1, 2, 3]))
 
 print("check whether all values are in range of 1 to 5:", numbers.between(1, 5))
+
